@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+           0      0.864     0.950     0.905        60
+           1      0.944     0.850     0.895        60
+
+    accuracy                          0.900       120
+   macro avg      0.904     0.900     0.900       120
+weighted avg      0.904     0.900     0.900       120
+
+AUC: 0.9531
+Test loss: 0.482405  Test acc: 0.900000

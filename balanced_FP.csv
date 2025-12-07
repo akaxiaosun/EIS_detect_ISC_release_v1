@@ -1,0 +1,6 @@
+﻿name,y_true,y_prob,y_pred
+soh_0.90_soc_90_BD_50ohm,0,0.31794184,0
+soh_1.00_soc_20_BD_10ohm,0,0.45713812,0
+soh_0.95_soc_100_BD_50ohm,0,0.5536911,1
+soh_0.90_soc_20_BD_50ohm,0,0.5251675,1
+soh_0.85_soc_20_BD_50ohm,0,0.79617935,1

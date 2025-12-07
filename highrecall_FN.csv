@@ -1,0 +1,4 @@
+﻿name,y_true,y_prob,y_pred
+soh_0.85_soc_100_CS_200ohm,1,0.005892441,0
+soh_0.90_soc_70_CS_200ohm,1,0.055437446,0
+soh_0.90_soc_90_CS_200ohm,1,0.053728845,0
